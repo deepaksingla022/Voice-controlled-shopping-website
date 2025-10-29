@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website</title>
+    <link rel="stylesheet" href="web.css">
+    <script src="https://kit.fontawesome.com/f30fac2c61.js" crossorigin="anonymous"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Catamaran:wght@200&family=Courgette&family=Edu+TAS+Beginner:wght@700&family=Lato:wght@300;900&family=Mukta:wght@700&family=Mulish:wght@300&family=Open+Sans&family=PT+Sans:ital,wght@1,700&family=Poppins:wght@300&family=Raleway:wght@100&family=Roboto&family=Roboto+Condensed:wght@700&family=Roboto+Slab&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <h1>ClothCrafters</h1>
+            </div>
+            <ul>
+                <li>
+                    <a id="home" onclick="homes()">Home</a>
+                    <a id="shop" onclick="shops()">Shop </a>
+                    <a id="blog" onclick="blogs()">Blog</a>
+                    <a id="about" onclick="abouts()">About</a>
+                    <a id="contact" onclick="contacts()">Contact</a>
+                    <i id="navCart" class="fa-sharp fa-solid fa-cart-shopping"></i>
+                    <span id="cartCount" class="cartCount">0</span>
+
+                </li>
+            </ul>
+        </nav>
+
+        <!-- mainpage -->
+
+        <div class="main">
+            <div class="mainText">
+                <h2>ClothCrafters</h2>
+                <h1 class="top">Super Value Deals</h1>
+                <h1>On All Products</h1>
+                <p>"Discover Your Fashion DNA Here!"</p>
+                <button>Explore</button>
+            </div>
+            <img src="m2.png" alt="">
+        </div>
+
+        <!-- Men Clothes -->
+
+        <div class="trend">
+            <div class="head">
+                <h1>ClothCrafters<span>Men's Wear</span></h1>
+            </div>
+            <div class="card">
+                <div class="crd" data-price="999">
+                    <img src="srt1.webp" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Cotton Trending Shirt's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i> <br>
+                        <button>Add to Cart</button>
+                    </div>
+                 </div>
+
+                 <div class="crd" data-price="1299">
+                    <img src="s1.jpg" alt="" onclick="show(this)">
+                    <div class="crdText">
+                        <h2>Cotton Trending Shirt's</h2>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i> <br>
+                        <button>Add to Cart</button>
+                    </div>
+                 </div>
+                    <div class="crd" data-price="1499">
+                        <img src="srt6.webp" alt="" onclick="show(this)">
+                        <div class="crdText">
+                            <h2>Cotton Trending Shirt's</h2>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i> <br>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+                <!-- Women Clothes -->
+
+                <div class="trend" id="trendSec">
+                    <div class="head">
+                        <h1>ClothCrafters <span>Women's Wear</span></h1>
+                    </div>
+                    <div class="card">
+                        <div class="crd" data-price="899">
+                            <img src="wn4.webp" alt="" onclick="show(this)">
+                            <div class="crdText">
+                                <h2>Trending Girl Dress</h2>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i> <br>
+                            <button>Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <div class="crd" data-price="1199">
+                            <img src="wn5.webp" alt="" onclick="show(this)">
+                            <div class="crdText">
+                                <h2>Trending Girl Dress</h2>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i> <br>
+                            <button>Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <div class="crd" data-price="1399">
+                            <img src="wn6.webp" alt="" onclick="show(this)">
+                            <div class="crdText">
+                                <h2>Trending Girl Dress</h2>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i> <br>
+                            <button>Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>  
+
+                  <!-- blogs -->
+                  <div class="trends">
+                    <div class="head">
+                        <h1>ClothCrafters<span>Men's Wear</span></h1>
+                    </div>
+                    <div class="card">
+                        <div class="blog">
+                            <img src="tr1.webp" alt="">
+                            <div class="blogText">
+                                <h2>Trending Girl Cloths</h2>
+                                <p>Step into a world of trendsetting fashion with our curated collection of girls' clothing! From vibrant prints to timeless classics, we've got the styles to make every girl feel like a fashion icon. Explore our latest blog post.</p>
+                                <a href="https://influencermarketinghub.com/best-fashion-blogs/">Read More</a>
+                            </div>
+                        </div>
+
+                        <div class="blog">
+                            <img src="tr3.webp" alt="">
+                            <div class="blogText">
+                                <h2>Trending Boys Cloths</h2>
+                                <p>"Dive into the world of cutting-edge fashion with our latest collection of boys' clothing! From streetwear staples to sophisticated essentials, we've curated the ultimate lineup of trendsetting styles for every young trendsetter. Check out our newest blog post.</p>
+                                <a href="https://www.apetogentleman.com/">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- about us -->
+
+                <div class="about">
+
+                    <div class="aboutus">
+                        <h1>#KnowUs</h1>
+                        <p>"Discover Your Fashion DNA Here!"</p>
+                    </div>
+
+                    <div class="me">
+                        <img src="lap.png" alt="">
+                        <div class="aboutText">
+                            <h1>Who we are ?</h1>
+                            <p>"Welcome to ClothCrafters! We're your go-to destination for trendy fashion and timeless classics. With a curated selection for men, women, and kids, we blend style and convenience seamlessly. Our team stays ahead of the curve, offering the latest trends and wardrobe essentials. But we're more than just a store; we're a community of fashion enthusiasts committed to exceptional service. Shop with us for a seamless experience from browsing to checkout, and discover the joy of self-expression through fashion."</p> 
+                        </div>
+                    </div>
+                </div>
+
+                <!-- contact -->
+
+                <div class="contact">
+
+                    <div class="contactus">
+                        <h1>#Let's Connect</h1>
+                        <p>"Fashion Forward, Confidence Amplified!"</p>
+                    </div>
+
+                    <div class="contactMe">
+                        <div class="contactText">
+                            <h1>Visit Our Office or Contact <br>
+                                Us Today</h1>
+                            <p>Address : Hisar,Haryana,India.</p>
+                            <p>Contact : deepsingla022@gmail.com</p>
+                            <p>Number : 9896541832</p>
+                        </div>
+                        <img src="map1.png" width="250px" height="500px" alt="">
+                    </div>
+
+                    <div class="form">
+                        <h1>Connect with Us. Fill Form</h1>
+                        <input type="text" id="FullName" placeholder="FullName"> <br>
+                        
+                        <input type="text" placeholder="Enter Email"> <br>
+                        <input type="text" placeholder="Enter contact no"> <br>
+                        <input type="text" placeholder="reason for contact "> <br>
+                        <input type="text" placeholder="Preferred method of contact"> <br>
+                        <input type="text" placeholder="Additional information"> <br>
+                        <button>Submit</button>
+
+                    </div>
+                </div>
+                 <!-- cart -->
+
+                 <div class="cart">
+                    <div class="cartText">
+                        <h1>Your Cart</h1>
+                        <div id="cartItems"></div>
+                        <h2 id="cartTotal">Total: $0</h2>
+                        <div class="btn">
+                            <button id="proceedToAddress">Proceed to Address</button>
+                            <button id="continueShopping" class="back">Continue Shopping</button>
+                        </div>
+                    </div>
+                 </div>
+
+                 <!-- Address / Checkout Step -->
+                 <div class="address" style="display: none;">
+                    <div class="cartText">
+                        <h1>Shipping Address</h1>
+                        <div class="form">
+                            <input type="text" id="addr_name" placeholder="Full Name"> <br>
+                            <input type="text" id="addr_email" placeholder="Email"> <br>
+                            <input type="text" id="addr_phone" placeholder="Contact Number"> <br>
+                            <input type="text" id="addr_line1" placeholder="Address Line 1"> <br>
+                            <input type="text" id="addr_line2" placeholder="Address Line 2"> <br>
+                            <input type="text" id="addr_city" placeholder="City"> <br>
+                            <input type="text" id="addr_zip" placeholder="ZIP/Postal Code"> <br>
+                            <div class="btn">
+                                <button id="toPayment">Proceed to Payment</button>
+                                <button id="backToCart" class="back">Back to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                 </div>
+
+                 <!-- Payment Step -->
+                 <div class="payment" style="display: none;">
+                    <div class="cartText">
+                        <h1>Payment</h1>
+                        <div id="paymentSummary"></div>
+                        <p>Order Total: <span id="paymentTotal">₹0</span></p>
+                        <p>Note: This is a demo payment screen.</p>
+                        <div class="btn">
+                            <button id="payNow">Pay Now</button>
+                            <button id="backToAddress" class="back">Back to Address</button>
+                        </div>
+                    </div>
+                 </div>
+
+       
+
+                <!-- Letter -->
+
+                <div class="letter">
+                    <div class="letterText">
+                        <h1>Sign Up for NewsLetter</h1>
+                        <p>"Style Redefined, Adventure Awaits!"</p>
+                    </div>
+                    <div class="inp">
+                    <a id="signup" onclick="signups()"><button>Signup</button></a>
+                    </div>
+                </div>
+
+                <!-- Footer -->
+
+                <div class="footer">
+                    <div class="footerText">
+                        <h2>ClothCrafters</h2>
+                        <p>Service </p>
+                        <p>Customer</p>
+                        <p>Satisfaction</p>
+                        
+
+                    </div>
+                    <div class="footerText">
+                        <h2>About US</h2>
+                        <p>Adrress : 9,New Cloth Market, <br>
+                            Hisar,New Cloth Market,<br>
+                            Hisar,125001</p>
+                        <p>Service</p>
+                        <p>Customer</p>
+                        <p>Satisfation</p>
+
+                    </div>
+                    <div class="footerText">
+                        <h2>Contect</h2>
+                        <p>9896541832</p>
+                        <p>Customer</p>
+                        <p>Comming up</p>
+                        <p>New Arrival</p>
+
+                    </div>
+                    <div class="footerText">
+                        <h2>Trending</h2>
+                        <p>Service</p>
+                        <p>Customer</p>
+                        <p>Shops</p>
+                        <p></p>
+
+                    </div>
+                </div>
+            </div>
+            <script src="web.js"></script>
+            <script>
+                // Voice recognition setup (Chrome & others)
+                const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+                if (SR) {
+                    const recognition = new SR();
+                    recognition.lang = 'en-US';
+                    recognition.continuous = true;
+                    recognition.interimResults = false;
+
+                    function clickIfExists(id){
+                        const el = document.getElementById(id);
+                        if (el) el.click();
+                    }
+
+                    function tryClick(selector){
+                        const el = document.querySelector(selector);
+                        if (el) el.click();
+                    }
+
+                    function firstClick(selector){
+                        const el = document.querySelector(selector);
+                        if (el) el.click();
+                    }
+
+                    recognition.onresult = function(event) {
+                        let result = event.results[event.results.length - 1][0].transcript.toLowerCase().trim();
+                        console.log('You said: ', result);
+
+                        // Navigation
+                        if (result.includes('scroll down')) {
+                            window.scrollBy(0,600);
+                        } else if (result.includes('scroll up')) {
+                            window.scrollBy(0,-600);
+                        } else if (result.includes('home')) {
+                            clickIfExists('home');
+                        } else if (result.includes('shop')) {
+                            clickIfExists('shop');
+                        } else if (result.includes('blog')) {
+                            clickIfExists('blog');
+                        } else if (result.includes('about')) {
+                            clickIfExists('about');
+                        } else if (result.includes('contact')) {
+                            clickIfExists('contact');
+                        } else if (result.includes('signup')) {
+                            clickIfExists('signup');
+
+                        // Cart open
+                        } else if (result.includes('open cart') || result === 'cart') {
+                            if (typeof showCart === 'function') { showCart(); }
+
+                        // Quantity and cart edits
+                        } else if (result.includes('increase quantity')) {
+                            firstClick('#cartItems .qtyInc');
+                        } else if (result.includes('decrease quantity')) {
+                            firstClick('#cartItems .qtyDec');
+                        } else if (result.includes('remove item')) {
+                            firstClick('#cartItems .removeItem');
+
+                        // Checkout steps
+                        } else if (result.includes('proceed to address') || result.includes('go to address')) {
+                            clickIfExists('proceedToAddress');
+                        } else if (result.includes('back to cart')) {
+                            clickIfExists('backToCart');
+                        } else if (result.includes('proceed to payment') || result.includes('go to payment')) {
+                            clickIfExists('toPayment');
+                        } else if (result.includes('back to address')) {
+                            clickIfExists('backToAddress');
+                        } else if (result.includes('pay now')) {
+                            clickIfExists('payNow');
+                        }
+                    };
+
+                    recognition.onerror = function(event) {
+                        console.error('Speech recognition error:', event.error);
+                    };
+
+                    // Auto-restart if it stops
+                    recognition.onend = function() {
+                        try { recognition.start(); } catch(e) { /* no-op */ }
+                    };
+
+                    // Start recognition
+                    try { recognition.start(); } catch(e) { console.error(e); }
+                } else {
+                    console.warn('SpeechRecognition not supported in this browser.');
+                }
+            </script>
+
+
+</body>
+
+</html>
